@@ -1,0 +1,477 @@
+[
+ {
+  "id": "welcome",
+  "group": "Account",
+  "name": "Welcome",
+  "to": "Student",
+  "when": "The student creates an account.",
+  "subject": "Welcome to The Global Pass",
+  "headline": "Welcome, {first name}",
+  "lead": "Your account is ready.",
+  "stage": null,
+  "body": [
+   "Hi {first name},",
+   "Your account is ready. You can now choose a service, see the documents it needs and start your application.",
+   "A good first step is your profile. Fill it once and every application form uses it."
+  ],
+  "button": "Open my profile",
+  "audience": "user"
+ },
+ {
+  "id": "account_created_by_agent",
+  "group": "Account",
+  "name": "Account created by an agent",
+  "to": "Student",
+  "when": "An agent adds the student.",
+  "subject": "{agent company} created your The Global Pass account",
+  "headline": "Your account is ready",
+  "lead": "Created for you by {agent company}.",
+  "stage": null,
+  "body": [
+   "Hi {first name},",
+   "{agent company} has created an account for you so they can prepare your visa application with you.",
+   "Sign in with this email address. {agent name} will give you your first password. Change it after you sign in.",
+   "You will be asked to sign your own consent before an application is submitted. Nobody can sign it for you."
+  ],
+  "button": "Sign in",
+  "audience": "user"
+ },
+ {
+  "id": "agent_registration_received",
+  "group": "Account",
+  "name": "Agent registration received",
+  "to": "Agent",
+  "when": "An agent registers.",
+  "subject": "We received your agent registration",
+  "headline": "We are reviewing your registration",
+  "lead": "You will hear from us as soon as it is approved.",
+  "stage": null,
+  "body": [
+   "Hi {agent name},",
+   "Thank you for registering {agent company} as an agent of The Global Pass.",
+   "Our team reviews every registration. You will get an email as soon as your account is approved. You cannot sign in until then."
+  ],
+  "button": null,
+  "audience": "user"
+ },
+ {
+  "id": "agent_approved",
+  "group": "Account",
+  "name": "Agent approved",
+  "to": "Agent",
+  "when": "The super admin approves the agent.",
+  "subject": "Your agent account is approved",
+  "headline": "Your agent account is approved",
+  "lead": "You can add students and start applications.",
+  "stage": null,
+  "body": [
+   "Hi {agent name},",
+   "Your agent account for {agent company} is approved.",
+   "You can now add your students, start applications for them and follow each one to the decision."
+  ],
+  "button": "Add my first student",
+  "audience": "user"
+ },
+ {
+  "id": "lawyer_registration_received",
+  "group": "Account",
+  "name": "Lawyer registration received",
+  "to": "Lawyer",
+  "when": "A lawyer registers.",
+  "subject": "We received your registration",
+  "headline": "We are checking your licence",
+  "lead": "You will hear from us when your account is active.",
+  "stage": null,
+  "body": [
+   "Hi {lawyer name},",
+   "Thank you for registering as a lawyer with The Global Pass.",
+   "Our team checks your licence before the account is activated. You will get an email when it is done."
+  ],
+  "button": null,
+  "audience": "user"
+ },
+ {
+  "id": "lawyer_approved",
+  "group": "Account",
+  "name": "Lawyer approved",
+  "to": "Lawyer",
+  "when": "The super admin approves the lawyer.",
+  "subject": "Your lawyer account is active",
+  "headline": "Your lawyer account is active",
+  "lead": "Cases will now be assigned to you.",
+  "stage": null,
+  "body": [
+   "Hi {lawyer name},",
+   "Your account is active. Applications for {country} in your practice areas will now be assigned to you.",
+   "Each one reaches you complete: documents verified, forms filled and consent signed."
+  ],
+  "button": "Open my cases",
+  "audience": "user"
+ },
+ {
+  "id": "password_reset",
+  "group": "Account",
+  "name": "Reset your password",
+  "to": "Any user",
+  "when": "The user asks for a new password.",
+  "subject": "Reset your The Global Pass password",
+  "headline": "Reset your password",
+  "lead": "This link works once, for 30 minutes.",
+  "stage": null,
+  "body": [
+   "Hi {first name},",
+   "We received a request to reset your password. The link below works once and for 30 minutes.",
+   "If you did not ask for this, ignore this email. Your password stays the same."
+  ],
+  "button": "Choose a new password",
+  "audience": "user"
+ },
+ {
+  "id": "application_started",
+  "group": "Application",
+  "name": "Application started",
+  "to": "Student",
+  "when": "An application is started by the student or their agent.",
+  "subject": "Your {service name} application has started",
+  "headline": "Your application has started",
+  "lead": "{service name} · {country}",
+  "stage": 0,
+  "body": [
+   "Hi {first name},",
+   "Your application for {service name} ({country}) has started {by agent}.",
+   "It needs {documents count} documents and {forms count} forms. The portal shows what is still missing at every step."
+  ],
+  "button": "Open my application",
+  "audience": "user"
+ },
+ {
+  "id": "reminder_items",
+  "group": "Application",
+  "name": "Reminder: items still needed",
+  "to": "Student, copy to agent",
+  "when": "An application has been waiting {days} days.",
+  "subject": "Still needed for your {service name} application",
+  "headline": "A few things are still needed",
+  "lead": "{service name} · {country}",
+  "stage": 0,
+  "body": [
+   "Hi {first name},",
+   "Your application cannot go to the lawyer yet. Still needed:",
+   "{list of missing documents, forms and consent}",
+   "Upload or fill these in the portal when you are ready."
+  ],
+  "button": "Continue my application",
+  "audience": "user"
+ },
+ {
+  "id": "consent_needed",
+  "group": "Application",
+  "name": "Consent needed",
+  "to": "Student",
+  "when": "An agent has prepared the application and only the consent is missing.",
+  "subject": "Please sign the consent for your {service name} application",
+  "headline": "One step left: your consent",
+  "lead": "{service name} · {country}",
+  "stage": 0,
+  "body": [
+   "Hi {first name},",
+   "{agent company} has prepared your application for {service name} ({country}). The last step is yours: read the consent and sign it by typing your full name.",
+   "Only you can sign it."
+  ],
+  "button": "Read and sign the consent",
+  "audience": "user"
+ },
+ {
+  "id": "payment_receipt",
+  "group": "Application",
+  "name": "Payment receipt",
+  "to": "Payer (student or agent)",
+  "when": "A payment succeeds.",
+  "subject": "Receipt for your {service name} payment",
+  "headline": "Payment received",
+  "lead": "{service name} · {country}",
+  "stage": 0,
+  "body": [
+   "Hi {first name},",
+   "We received your payment. Thank you.",
+   "Government fee: {government fee}\nProcessing fee: {processing fee}\nTotal paid: {total} on {date}\nPayment reference: {payment reference}",
+   "The government fee is passed to {authority}. Keep this email for your records."
+  ],
+  "button": "View the application",
+  "audience": "user"
+ },
+ {
+  "id": "application_submitted",
+  "group": "Application",
+  "name": "Application submitted",
+  "to": "Student, copy to agent",
+  "when": "The application is submitted for legal review.",
+  "subject": "Your {service name} application is with the lawyer",
+  "headline": "Your application is with the lawyer",
+  "lead": "{service name} · {country}",
+  "stage": 1,
+  "body": [
+   "Hi {first name},",
+   "Your application is complete and is now with {lawyer name} for review.",
+   "If anything needs changing, you will get an email. Otherwise the next message tells you it has been filed."
+  ],
+  "button": "Open my application",
+  "audience": "user"
+ },
+ {
+  "id": "changes_requested",
+  "group": "Application",
+  "name": "Changes requested",
+  "to": "Student, copy to agent",
+  "when": "The lawyer asks for changes.",
+  "subject": "Changes needed on your {service name} application",
+  "headline": "Changes are needed",
+  "lead": "{service name} · {country}",
+  "stage": 1,
+  "body": [
+   "Hi {first name},",
+   "{lawyer name} reviewed your application and asked for changes:",
+   "{lawyer note}",
+   "Make the changes in the portal and submit again."
+  ],
+  "button": "See what to change",
+  "audience": "user"
+ },
+ {
+  "id": "new_message",
+  "group": "Application",
+  "name": "New message",
+  "to": "Student, agent or lawyer",
+  "when": "Someone writes on the case and the reader has not opened it.",
+  "subject": "New message about your {service name} application",
+  "headline": "You have a new message",
+  "lead": "{service name} · {country}",
+  "stage": null,
+  "body": [
+   "Hi {first name},",
+   "{sender name} sent you a message about {service name} ({country}).",
+   "For your privacy the message itself is not in this email. Read and answer it in the portal."
+  ],
+  "button": "Read the message",
+  "audience": "user"
+ },
+ {
+  "id": "application_filed",
+  "group": "Application",
+  "name": "Application filed",
+  "to": "Student, copy to agent",
+  "when": "The lawyer files the application.",
+  "subject": "Your {service name} application has been filed",
+  "headline": "Your application has been filed",
+  "lead": "{service name} · {country}",
+  "stage": 2,
+  "body": [
+   "Hi {first name},",
+   "Your application was filed with {authority} on {date}.",
+   "Reference: {file number}",
+   "The authority makes the decision and no outcome is guaranteed. We will write to you as soon as there is news."
+  ],
+  "button": "Open my application",
+  "audience": "user"
+ },
+ {
+  "id": "decision_received",
+  "group": "Application",
+  "name": "Decision received",
+  "to": "Student, copy to agent",
+  "when": "A decision is recorded on the case.",
+  "subject": "There is a decision on your {service name} application",
+  "headline": "There is a decision",
+  "lead": "{service name} · {country}",
+  "stage": 3,
+  "body": [
+   "Hi {first name},",
+   "{authority} has made a decision on your application.",
+   "Open the portal to read it and to see what happens next."
+  ],
+  "button": "See the decision",
+  "audience": "user"
+ },
+ {
+  "id": "document_rejected",
+  "group": "Compliance",
+  "name": "Document rejected",
+  "to": "Student, copy to agent",
+  "when": "Our team rejects a document.",
+  "subject": "Please replace your {document name}",
+  "headline": "Please replace one document",
+  "lead": "{document name}",
+  "stage": null,
+  "body": [
+   "Hi {first name},",
+   "We could not verify the {document name} you uploaded for {service name}.",
+   "Reason: {reason}",
+   "Please upload a new file. The application goes to the lawyer once every required document is verified."
+  ],
+  "button": "Replace the document",
+  "audience": "user"
+ },
+ {
+  "id": "documents_verified",
+  "group": "Compliance",
+  "name": "All documents verified",
+  "to": "Student, copy to agent",
+  "when": "The last required document is verified.",
+  "subject": "Your documents are verified",
+  "headline": "Your documents are verified",
+  "lead": "{service name} · {country}",
+  "stage": null,
+  "body": [
+   "Hi {first name},",
+   "Every required document for your {service name} application has been checked and verified.",
+   "{next step: forms, consent, payment or submit}"
+  ],
+  "button": "Continue my application",
+  "audience": "user"
+ },
+ {
+  "id": "issuer_request",
+  "group": "Compliance",
+  "name": "Confirmation request to an issuer",
+  "to": "Bank, chartered accountant, employer, school",
+  "when": "Our team asks the issuer to confirm a document. Sent only to an address in the trusted issuer list.",
+  "subject": "Please confirm a document issued to {student name}",
+  "headline": "Please confirm a document",
+  "lead": "Issued to {student name}",
+  "stage": null,
+  "body": [
+   "Dear {issuer name},",
+   "The Global Pass is preparing a visa application for {student name}, who has given us a {document name} issued by you {reference note} and has agreed that we show it to you.",
+   "Please open the link below, look at the document and tell us whether you issued it and whether it is unaltered. It takes about a minute.",
+   "The link works once and until {expiry date}. If you did not expect this message, you can ignore it."
+  ],
+  "button": "Open the document",
+  "audience": "issuer"
+ },
+ {
+  "id": "issuer_reminder",
+  "group": "Compliance",
+  "name": "Reminder to an issuer",
+  "to": "Bank, chartered accountant, employer, school",
+  "when": "No answer after {days} days and the link is still valid.",
+  "subject": "Reminder: please confirm a document issued to {student name}",
+  "headline": "Reminder: please confirm a document",
+  "lead": "Issued to {student name}",
+  "stage": null,
+  "body": [
+   "Dear {issuer name},",
+   "On {date sent} we asked you to confirm a {document name} issued to {student name} {reference note}.",
+   "We have not received an answer yet. The link below still works until {expiry date}."
+  ],
+  "button": "Open the document",
+  "audience": "issuer"
+ },
+ {
+  "id": "issuer_answered",
+  "group": "Compliance",
+  "name": "Issuer answered",
+  "to": "Our team",
+  "when": "An issuer confirms or does not confirm a document.",
+  "subject": "{issuer name} answered: {document name} of {student name}",
+  "headline": "An issuer has answered",
+  "lead": "{document name} of {student name}",
+  "stage": null,
+  "body": [
+   "{issuer name} answered the confirmation request for the {document name} of {student name} ({service name}).",
+   "Answer: {confirmed or not confirmed}\nNote: {issuer note}",
+   "The answer is saved on the case as proof. Record the verdict to finish the check."
+  ],
+  "button": "Open the case",
+  "audience": "user"
+ },
+ {
+  "id": "case_assigned",
+  "group": "Team",
+  "name": "New case assigned",
+  "to": "Lawyer",
+  "when": "A case is assigned to the lawyer.",
+  "subject": "New case: {service name} for {student name}",
+  "headline": "A new case is assigned to you",
+  "lead": "{service name} · {country}",
+  "stage": null,
+  "body": [
+   "Hi {lawyer name},",
+   "A new application has been assigned to you: {service name} ({country}) for {student name}.",
+   "You will get another email when it is complete and ready for your review."
+  ],
+  "button": "Open the case",
+  "audience": "user"
+ },
+ {
+  "id": "ready_for_review",
+  "group": "Team",
+  "name": "Ready for review",
+  "to": "Lawyer",
+  "when": "The application is submitted.",
+  "subject": "Ready for review: {service name} for {student name}",
+  "headline": "Ready for your review",
+  "lead": "{service name} · {student name}",
+  "stage": null,
+  "body": [
+   "Hi {lawyer name},",
+   "The application of {student name} for {service name} is complete.",
+   "Documents: {verified count} of {uploaded count} verified. The verification report with the proof is on the case.",
+   "Approve and file it, or request changes."
+  ],
+  "button": "Review the case",
+  "audience": "user"
+ },
+ {
+  "id": "agent_update",
+  "group": "Team",
+  "name": "Student application update",
+  "to": "Agent",
+  "when": "An application of one of the agent's students changes status.",
+  "subject": "{student name}: {service name} is now {status}",
+  "headline": "An application has moved",
+  "lead": "{student name} · {service name}",
+  "stage": null,
+  "body": [
+   "Hi {agent name},",
+   "The application of {student name} for {service name} ({country}) changed to: {status}.",
+   "{what is needed next, if anything}"
+  ],
+  "button": "Open the application",
+  "audience": "user"
+ },
+ {
+  "id": "registration_to_approve",
+  "group": "Team",
+  "name": "Registration to approve",
+  "to": "Super admin",
+  "when": "An agent or a lawyer registers.",
+  "subject": "New {agent or lawyer} registration to approve",
+  "headline": "A registration is waiting",
+  "lead": "{agent or lawyer}",
+  "stage": null,
+  "body": [
+   "{name} registered as {agent or lawyer}.",
+   "Company or licence: {agent company, or licence type and number}\nCountry: {country}\nEmail: {email}\nMobile: {mobile}",
+   "They cannot sign in until you approve the account."
+  ],
+  "button": "Review the registration",
+  "audience": "user"
+ },
+ {
+  "id": "conversation_waiting",
+  "group": "Team",
+  "name": "Conversation waiting",
+  "to": "Our team",
+  "when": "A student asks the assistant to talk to the team.",
+  "subject": "{student name} is waiting for a reply",
+  "headline": "A student is waiting for a reply",
+  "lead": "{student name}",
+  "stage": null,
+  "body": [
+   "{student name} asked to talk to the team.",
+   "Last message: {first line of the message}"
+  ],
+  "button": "Open the conversation",
+  "audience": "user"
+ }
+]

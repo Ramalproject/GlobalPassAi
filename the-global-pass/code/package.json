@@ -1,0 +1,21 @@
+{
+  "name": "firmli-visa",
+  "private": true,
+  "packageManager": "pnpm@9.15.0",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "db:up": "docker compose up -d mysql",
+    "db:migrate": "pnpm --filter @firmli/visa-api run db:migrate",
+    "db:seed": "pnpm --filter @firmli/visa-api run db:seed",
+    "api:openapi": "pnpm --filter @firmli/visa-api run openapi"
+  },
+  "devDependencies": {
+    "prettier": "^3.4.0",
+    "turbo": "^2.3.0",
+    "typescript": "^5.9.0"
+  }
+}

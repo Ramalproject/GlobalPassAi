@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Assistant</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#161C2D}a:hover{color:#26304A}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; display: flex; flex-direction: column; background: #F3F5F9; color: #161C2D; font-family: 'Plus Jakarta Sans', system-ui, sans-serif">
+<header style="padding: 54px 16px 14px; display: flex; align-items: center; gap: 12px; background: #F3F5F9">
+<a href="Home.dc.html" aria-label="Back" style="flex: none; width: 44px; height: 44px; border-radius: 14px; background: #fff; box-shadow: 0 1px 2px rgba(22, 28, 45, 0.05), 0 6px 20px rgba(22, 28, 45, 0.06); display: flex; align-items: center; justify-content: center; color: #161C2D"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></a>
+<div style="flex: 1; min-width: 0"><h1 style="margin: 0; font-size: 19px; line-height: 1.25; font-weight: 800">Assistant</h1><p style="margin: 2px 0 0; font-size: 13px; color: #5A6478">Answers from this portal. Not legal advice.</p></div>
+</header><div style="flex: 1; min-height: 0; overflow: hidden; padding: 4px 20px 12px; display: flex; flex-direction: column; gap: 12px">
+<div style="align-self: flex-start; max-width: 82%; padding: 12px 14px; border-radius: 20px; border-bottom-left-radius: 6px; background: #fff; box-shadow: 0 1px 2px rgba(22, 28, 45, 0.05), 0 6px 20px rgba(22, 28, 45, 0.06); font-size: 15px; line-height: 1.45">Hi Alex. I can find a service, list its documents and fees, or tell you where your application is.</div>
+<div style="align-self: flex-end; max-width: 82%; padding: 12px 14px; border-radius: 20px; border-bottom-right-radius: 6px; background: #161C2D; color: #fff; font-size: 15px; line-height: 1.45">What documents do I need for the visitor visa?</div>
+<div style="align-self: flex-start; max-width: 82%; padding: 12px 14px; border-radius: 20px; border-bottom-left-radius: 6px; background: #fff; box-shadow: 0 1px 2px rgba(22, 28, 45, 0.05), 0 6px 20px rgba(22, 28, 45, 0.06); font-size: 15px; line-height: 1.45">10 required documents, starting with your passport, photo and income proofs.<a href="Documents.dc.html" style="margin-top: 10px; min-height: 44px; padding: 0 12px; display: flex; align-items: center; justify-content: space-between; border-radius: 12px; background: #F3F5F9; font-size: 14px; font-weight: 700; text-decoration: none">Open the checklist <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a></div>
+<div style="align-self: flex-end; max-width: 82%; padding: 12px 14px; border-radius: 20px; border-bottom-right-radius: 6px; background: #161C2D; color: #fff; font-size: 15px; line-height: 1.45">How much are the fees?</div>
+<div style="align-self: flex-start; max-width: 82%; padding: 12px 14px; border-radius: 20px; border-bottom-left-radius: 6px; background: #fff; box-shadow: 0 1px 2px rgba(22, 28, 45, 0.05), 0 6px 20px rgba(22, 28, 45, 0.06); font-size: 15px; line-height: 1.45">CA$185.00: the government fee. You pay it in the app before you submit.</div>
+<div style="margin-top: auto; display: flex; gap: 8px; overflow: hidden"><button style="flex: none; height: 38px; padding: 0 14px; border: 1.5px solid #D5DAE3; border-radius: 999px; background: #fff; font: inherit; font-size: 13px; font-weight: 700; color: #161C2D">Where is my application?</button><button style="flex: none; height: 38px; padding: 0 14px; border: 1.5px solid #D5DAE3; border-radius: 999px; background: #fff; font: inherit; font-size: 13px; font-weight: 700; color: #161C2D">Talk to the team</button></div>
+</div><div style="padding: 10px 16px 28px; background: #fff; border-top: 1px solid #E6E9F0; display: flex; gap: 10px; align-items: center"><label for="msg" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">Message</label><input id="msg" placeholder="Ask about visas, documents or fees" style="width: 100%; height: 52px; box-sizing: border-box; padding: 0 14px; border: 1.5px solid #DDE2EA; border-radius: 14px; background: #fff; font: inherit; font-size: 16px; color: #161C2D; height: 48px; border-radius: 24px; background: #F3F5F9; border-color: transparent; font-size: 15px"><button aria-label="Send" style="flex: none; width: 48px; height: 48px; border: 0; border-radius: 50%; background: linear-gradient(135deg, #FFC400, #FF7A00); color: #161C2D; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
